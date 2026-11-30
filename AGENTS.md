@@ -83,3 +83,16 @@ inputSchema, callback), return via `Simple_MCP_Tools::ok()/err()`, and route wri
 `Simple_MCP_Tools::can_read_post()/can_edit_post()/can_publish_type()/acf_cap_check()` and
 return `Simple_MCP_Tools::err_cap()` on denial — the registry gate only controls visibility,
 not object-level rights.
+
+## Client data
+
+This repository is public, or may become public. Never commit client-identifying
+information:
+
+- client or project names (use "a production store", not the real name)
+- client hostnames — write `shop.test`, never `real-client.test`
+- store statistics (product, order or customer counts)
+- incident reports that name a client ("the batch CLI wiped ~777 term pairs of <client>")
+
+This covers code, comments, tests, docs **and commit messages**. Internal notes that
+need the real names belong in a private repo or in `.plans/`, never here.
